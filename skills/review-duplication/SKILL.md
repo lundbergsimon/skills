@@ -4,6 +4,14 @@ description: Use when you want the AI agent to review code for duplication.
 disable-model-invocation: true
 ---
 
+# Goal
+
+Review code for duplication and determine whether it is true duplication or accidental duplication.
+
+Only review the code that the user provides. If nothing is provided, review the entire source code.
+
+# Instructions
+
 When reviewing code for duplication, distinguish two kinds:
 
 1. **True duplication**: code that represents the same knowledge or rule.
